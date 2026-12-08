@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{font-family:system-ui,"Hiragino Sans",sans-serif;margin:0;padding:12px;max-width:720px;margin:auto;line-height:1.6;color:#1a2433;background:#f7f9fc}
+h1{font-size:1.15rem}label{display:block;margin:8px 0;font-size:.9rem}input,select{width:100%;padding:10px;font-size:1rem;border:1px solid #9aa7b8;border-radius:6px}
+button{padding:10px 14px;font-size:1rem;margin:8px 0;border-radius:6px;border:1px solid #1d3b6e;background:#1d3b6e;color:#fff}
+table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{border:1px solid #cdd6e2;padding:6px}tr.win{background:#e6f6ea}
+.best{padding:10px;background:#fff3cd;border-radius:6px}.badge-ref{display:inline-block;background:#eef;padding:2px 8px;border-radius:10px;font-size:.75rem}
+.danger{color:#a40000}.warn{color:#8a5a00}.disc{font-size:.75rem;color:#555}pre{white-space:pre-wrap;background:#fff;border:1px solid #cdd6e2;padding:8px;font-size:.8rem}

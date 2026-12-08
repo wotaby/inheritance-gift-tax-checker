@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生前贈与 暦年課税 vs 相続時精算課税 チェッカー</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>生前贈与「暦年課税（7年持ち戻し）vs 相続時精算課税」損得＆期限防衛チェッカー</h1>
+<p class="disc">※参考目安（2026年12月時点）のシミュレーションです。最終判断は税務署・税理士へご確認ください。</p></header>
+<main><section class="form">
+<label>贈与者の年齢(贈与年1/1時点)<input id="giverAge" type="number" inputmode="numeric" min="0"></label>
+<label>受贈者<select id="relation"><option value="child18">18歳以上の子(推定相続人)</option><option value="grandNo">18歳以上の孫(相続・遺贈なし)</option><option value="grandYes">18歳以上の孫(遺贈等あり)</option><option value="minor">18歳未満・配偶者等</option></select></label>
+<label>年間贈与額(円)<input id="annual" type="number" inputmode="numeric" min="0"></label>
+<label>継続年数(1〜10)<input id="years" type="number" inputmode="numeric" min="0"></label>
+<label>同一年に他の精算課税贈与者<select id="otherGiver"><option value="no">なし</option><option value="yes">あり</option></select></label>
+<label>贈与者の推定遺産総額(円)<input id="estate" type="number" inputmode="numeric" min="0"></label>
+<label>法定相続人の数(1〜5)<input id="heirs" type="number" inputmode="numeric" min="0"></label>
+<label>想定限界相続税率%(任意・手入力上書き)<input id="marginalOverride" type="number" inputmode="numeric" min="0"></label>
+<label>贈与税基礎控除(円・上書き可)<input id="basic" type="number" inputmode="numeric" min="0"></label>
+<label>精算課税 特別控除(円・上書き可)<input id="specialLimit" type="number" inputmode="numeric" min="0"></label>
+<label>精算課税 超過税率%<input id="excessRate" type="number" inputmode="numeric" min="0"></label>
+<label>延長4年間の加算除外額(円)<input id="extDeduct" type="number" inputmode="numeric" min="0"></label>
+<button id="reset" type="button">入力をリセット</button></section>
+<section id="result" aria-live="polite"></section></main>
+<footer><p class="disc">免責：本ツールは概算であり税務アドバイスではありません。不動産評価・遺贈の有無・他の特例等で税額は変動します。制度値は手入力で上書きできます。</p></footer>
+<script src="app.js"></script></body></html>
